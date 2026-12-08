@@ -10,6 +10,8 @@ DOMAIN-SUFFIX,ads.facebook.com,REJECT
 DOMAIN-SUFFIX,ads.instagramstoryviewer.org,REJECT
 DOMAIN-SUFFIX,an.facebook.com,REJECT
 DOMAIN-SUFFIX,analytics.facebook.com,REJECT
+DOMAIN-SUFFIX,analytics.meta-fusion.com,REJECT
+DOMAIN-SUFFIX,analytics.meta-one.de,REJECT
 DOMAIN-SUFFIX,badge.facebook.com,REJECT
 DOMAIN-SUFFIX,badges.instagram.com,REJECT
 DOMAIN-SUFFIX,metrics.meta.vn,REJECT
